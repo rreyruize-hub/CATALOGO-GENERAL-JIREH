@@ -1,0 +1,941 @@
+[
+  {
+    "id": "prod_alarma_sonora_reversa_hella",
+    "nombre": "Alarma Sonora Reversa Hella",
+    "tipo": "Alarma de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Señalización Vehicular",
+    "descripcion": "Alarma sonora de reversa Hella para vehículos y maquinaria pesada.",
+    "etiquetas": [
+      "alarma",
+      "sonora",
+      "reversa",
+      "hella"
+    ],
+    "color": "",
+    "imagen": "/productos/alarma_sonora_reversa_hella.jpg",
+    "relacionados": [
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex",
+      "prod_cinta_reflectiva_3m_roja"
+    ]
+  },
+  {
+    "id": "prod_bandera_seguridad_reflectiva_vehiculo_asta",
+    "nombre": "Bandera Seguridad Reflectiva Vehiculo Asta",
+    "tipo": "Señalización",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Señalización Vial",
+    "descripcion": "Bandera de seguridad reflectiva para identificación de vehículos.",
+    "etiquetas": [
+      "bandera",
+      "seguridad",
+      "reflectiva",
+      "vehiculo",
+      "asta"
+    ],
+    "color": "",
+    "imagen": "/productos/bandera_seguridad_reflectiva_vehiculo_asta.jpg",
+    "relacionados": [
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_cinta_reflectiva_3m_roja",
+      "prod_bota_seguridad_industrial_marron"
+    ]
+  },
+  {
+    "id": "prod_bota_industrial_pvc_trosaurio_negra",
+    "nombre": "Bota Industrial Pvc Trosaurio Negra",
+    "tipo": "Calzado Industrial",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Calzado de Seguridad",
+    "descripcion": "Bota de caucho DINOSAURIO negra, resistente e impermeable para trabajo pesado.",
+    "etiquetas": [
+      "bota",
+      "industrial",
+      "pvc",
+      "trosaurio",
+      "negra"
+    ],
+    "color": "",
+    "imagen": "/productos/bota_industrial_pvc_trosaurio_negra.jpg",
+    "relacionados": [
+      "prod_bota_seguridad_industrial_marron",
+      "prod_botas_de_hule_blancas_impermeables",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119"
+    ]
+  },
+  {
+    "id": "prod_bota_seguridad_industrial_marron",
+    "nombre": "Bota Seguridad Industrial Marron",
+    "tipo": "Calzado Industrial",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Calzado de Seguridad",
+    "descripcion": "Bota de seguridad industrial en cuero marrón con puntera reforzada.",
+    "etiquetas": [
+      "bota",
+      "seguridad",
+      "industrial",
+      "marron"
+    ],
+    "color": "",
+    "imagen": "/productos/bota_seguridad_industrial_marron.jpg",
+    "relacionados": [
+      "prod_bota_industrial_pvc_trosaurio_negra",
+      "prod_botas_de_hule_blancas_impermeables",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119"
+    ]
+  },
+  {
+    "id": "prod_botas_de_hule_blancas_impermeables",
+    "nombre": "Botas De Hule Blancas Impermeables",
+    "tipo": "Calzado Industrial",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Calzado de Seguridad",
+    "descripcion": "Botas de hule blancas impermeables para industria alimentaria o química.",
+    "etiquetas": [
+      "botas",
+      "hule",
+      "blancas",
+      "impermeables"
+    ],
+    "color": "",
+    "imagen": "/productos/botas_de_hule_blancas_impermeables.jpg",
+    "relacionados": [
+      "prod_bota_seguridad_industrial_marron",
+      "prod_bota_industrial_pvc_trosaurio_negra",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119"
+    ]
+  },
+  {
+    "id": "prod_cable_electrico_calibre_10_124",
+    "nombre": "Cable Electrico Calibre 10",
+    "tipo": "Cable Conductor",
+    "categoria": "Electricidad",
+    "subcategoria": "Cables y Conductores",
+    "descripcion": "Cable eléctrico de cobre con aislamiento PVC de alta conductividad.",
+    "etiquetas": [
+      "cable",
+      "electrico",
+      "calibre"
+    ],
+    "color": "",
+    "imagen": "/productos/cable_electrico_calibre_10_124.jpg",
+    "relacionados": [
+      "prod_cable_electrico_calibre_10_134",
+      "prod_multimetro_digital_fluke_137",
+      "prod_multimetro_digital_fluke_127",
+      "prod_multimetro_digital_fluke_117"
+    ]
+  },
+  {
+    "id": "prod_cable_electrico_calibre_10_134",
+    "nombre": "Cable Electrico Calibre 10",
+    "tipo": "Cable Conductor",
+    "categoria": "Electricidad",
+    "subcategoria": "Cables y Conductores",
+    "descripcion": "Cable eléctrico de cobre con aislamiento PVC de alta conductividad.",
+    "etiquetas": [
+      "cable",
+      "electrico",
+      "calibre"
+    ],
+    "color": "",
+    "imagen": "/productos/cable_electrico_calibre_10_134.jpg",
+    "relacionados": [
+      "prod_cable_electrico_calibre_10_124",
+      "prod_multimetro_digital_fluke_137",
+      "prod_multimetro_digital_fluke_127",
+      "prod_multimetro_digital_fluke_117"
+    ]
+  },
+  {
+    "id": "prod_camisa_manga_larga_columbia_multiusos",
+    "nombre": "Camisa Manga Larga Columbia Multiusos",
+    "tipo": "Indumentaria",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Ropa de Trabajo",
+    "descripcion": "Camisa Columbia PFG Bahama II de manga larga, resistente al sol y agua.",
+    "etiquetas": [
+      "camisa",
+      "manga",
+      "larga",
+      "columbia",
+      "multiusos"
+    ],
+    "color": "",
+    "imagen": "/productos/camisa_manga_larga_columbia_multiusos.jpg",
+    "relacionados": [
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex",
+      "prod_cinta_reflectiva_3m_roja"
+    ]
+  },
+  {
+    "id": "prod_camisas_alta_visibilidad_reflectantes",
+    "nombre": "Camisas Alta Visibilidad Reflectantes",
+    "tipo": "Indumentaria Reflectiva",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Ropa de Alta Visibilidad",
+    "descripcion": "Camisas de alta visibilidad con cintas reflectantes para trabajo nocturno.",
+    "etiquetas": [
+      "camisas",
+      "alta",
+      "visibilidad",
+      "reflectantes"
+    ],
+    "color": "",
+    "imagen": "/productos/camisas_alta_visibilidad_reflectantes.jpg",
+    "relacionados": [
+      "prod_camisola_mangalarga_proseguridad_alta_visibilidad",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex"
+    ]
+  },
+  {
+    "id": "prod_camisola_mangalarga_proseguridad_alta_visibilidad",
+    "nombre": "Camisola Mangalarga Proseguridad Alta Visibilidad",
+    "tipo": "Indumentaria Reflectiva",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Ropa de Alta Visibilidad",
+    "descripcion": "Camisola manga larga PROSEGURIDAD con bandas reflectantes de alta visibilidad.",
+    "etiquetas": [
+      "camisola",
+      "mangalarga",
+      "proseguridad",
+      "alta",
+      "visibilidad"
+    ],
+    "color": "",
+    "imagen": "/productos/camisola_mangalarga_proseguridad_alta_visibilidad.jpg",
+    "relacionados": [
+      "prod_camisas_alta_visibilidad_reflectantes",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex"
+    ]
+  },
+  {
+    "id": "prod_casco_msa_blanco_121",
+    "nombre": "Casco Msa Blanco",
+    "tipo": "Casco de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Protección Cabeza",
+    "descripcion": "Casco de seguridad industrial MSA de alta resistencia con suspensión ajustable.",
+    "etiquetas": [
+      "casco",
+      "msa",
+      "blanco"
+    ],
+    "color": "",
+    "imagen": "/productos/casco_msa_blanco_121.jpg",
+    "relacionados": [
+      "prod_casco_msa_blanco_141",
+      "prod_casco_msa_blanco_131",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119"
+    ]
+  },
+  {
+    "id": "prod_casco_msa_blanco_131",
+    "nombre": "Casco Msa Blanco",
+    "tipo": "Casco de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Protección Cabeza",
+    "descripcion": "Casco de seguridad industrial MSA de alta resistencia con suspensión ajustable.",
+    "etiquetas": [
+      "casco",
+      "msa",
+      "blanco"
+    ],
+    "color": "",
+    "imagen": "/productos/casco_msa_blanco_131.jpg",
+    "relacionados": [
+      "prod_casco_msa_blanco_141",
+      "prod_casco_msa_blanco_121",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119"
+    ]
+  },
+  {
+    "id": "prod_casco_msa_blanco_141",
+    "nombre": "Casco Msa Blanco",
+    "tipo": "Casco de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Protección Cabeza",
+    "descripcion": "Casco de seguridad industrial MSA de alta resistencia con suspensión ajustable.",
+    "etiquetas": [
+      "casco",
+      "msa",
+      "blanco"
+    ],
+    "color": "",
+    "imagen": "/productos/casco_msa_blanco_141.jpg",
+    "relacionados": [
+      "prod_casco_msa_blanco_131",
+      "prod_casco_msa_blanco_121",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119"
+    ]
+  },
+  {
+    "id": "prod_cemento_portland_apasco_128",
+    "nombre": "Cemento Portland Apasco",
+    "tipo": "Material de Construcción",
+    "categoria": "Construcción",
+    "subcategoria": "Obra Gris",
+    "descripcion": "Cemento Portland Apasco de alta resistencia para concretos y morteros.",
+    "etiquetas": [
+      "cemento",
+      "portland",
+      "apasco"
+    ],
+    "color": "",
+    "imagen": "/productos/cemento_portland_apasco_128.jpg",
+    "relacionados": [
+      "prod_cemento_portland_apasco_138",
+      "prod_lona_toldo_cubierta_impermeable_camion",
+      "prod_ductos_rigidos_ventilacion_mineria",
+      "prod_ducto_ventilacion_flexible_mineria"
+    ]
+  },
+  {
+    "id": "prod_cemento_portland_apasco_138",
+    "nombre": "Cemento Portland Apasco",
+    "tipo": "Material de Construcción",
+    "categoria": "Construcción",
+    "subcategoria": "Obra Gris",
+    "descripcion": "Cemento Portland Apasco de alta resistencia para concretos y morteros.",
+    "etiquetas": [
+      "cemento",
+      "portland",
+      "apasco"
+    ],
+    "color": "",
+    "imagen": "/productos/cemento_portland_apasco_138.jpg",
+    "relacionados": [
+      "prod_cemento_portland_apasco_128",
+      "prod_lona_toldo_cubierta_impermeable_camion",
+      "prod_ductos_rigidos_ventilacion_mineria",
+      "prod_ducto_ventilacion_flexible_mineria"
+    ]
+  },
+  {
+    "id": "prod_cinta_metrica_stanley_122",
+    "nombre": "Cinta Metrica Stanley",
+    "tipo": "Instrumento de Medición",
+    "categoria": "Ferretería",
+    "subcategoria": "Medición",
+    "descripcion": "Cinta métrica Stanley con recubrimiento nylon, lectura dual métrico/imperial.",
+    "etiquetas": [
+      "cinta",
+      "metrica",
+      "stanley"
+    ],
+    "color": "",
+    "imagen": "/productos/cinta_metrica_stanley_122.jpg",
+    "relacionados": [
+      "prod_cinta_metrica_stanley_142",
+      "prod_cinta_metrica_stanley_132",
+      "prod_indicador_retenedor_tuercas_rueda",
+      "prod_cinta_reflectiva_3m_roja"
+    ]
+  },
+  {
+    "id": "prod_cinta_metrica_stanley_132",
+    "nombre": "Cinta Metrica Stanley",
+    "tipo": "Instrumento de Medición",
+    "categoria": "Ferretería",
+    "subcategoria": "Medición",
+    "descripcion": "Cinta métrica Stanley con recubrimiento nylon, lectura dual métrico/imperial.",
+    "etiquetas": [
+      "cinta",
+      "metrica",
+      "stanley"
+    ],
+    "color": "",
+    "imagen": "/productos/cinta_metrica_stanley_132.jpg",
+    "relacionados": [
+      "prod_cinta_metrica_stanley_142",
+      "prod_cinta_metrica_stanley_122",
+      "prod_indicador_retenedor_tuercas_rueda",
+      "prod_cinta_reflectiva_3m_roja"
+    ]
+  },
+  {
+    "id": "prod_cinta_metrica_stanley_142",
+    "nombre": "Cinta Metrica Stanley",
+    "tipo": "Instrumento de Medición",
+    "categoria": "Ferretería",
+    "subcategoria": "Medición",
+    "descripcion": "Cinta métrica Stanley con recubrimiento nylon, lectura dual métrico/imperial.",
+    "etiquetas": [
+      "cinta",
+      "metrica",
+      "stanley"
+    ],
+    "color": "",
+    "imagen": "/productos/cinta_metrica_stanley_142.jpg",
+    "relacionados": [
+      "prod_cinta_metrica_stanley_132",
+      "prod_cinta_metrica_stanley_122",
+      "prod_indicador_retenedor_tuercas_rueda",
+      "prod_cinta_reflectiva_3m_roja"
+    ]
+  },
+  {
+    "id": "prod_cinta_reflectiva_3m_roja",
+    "nombre": "Cinta Reflectiva 3M Roja",
+    "tipo": "Material Reflectivo",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Señalización",
+    "descripcion": "Cinta reflectiva 3M roja de alta intensidad para señalización de seguridad.",
+    "etiquetas": [
+      "cinta",
+      "reflectiva",
+      "roja"
+    ],
+    "color": "",
+    "imagen": "/productos/cinta_reflectiva_3m_roja.jpg",
+    "relacionados": [
+      "prod_bandera_seguridad_reflectiva_vehiculo_asta",
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex"
+    ]
+  },
+  {
+    "id": "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex",
+    "nombre": "Cunas Mineras Camioneta 5 Toneladas Salmon Vortex",
+    "tipo": "Equipo de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Equipo Minero",
+    "descripcion": "Cuñas mineras para inmovilización de vehículos pesados de hasta 5 toneladas.",
+    "etiquetas": [
+      "cunas",
+      "mineras",
+      "camioneta",
+      "toneladas",
+      "salmon",
+      "vortex"
+    ],
+    "color": "",
+    "imagen": "/productos/cunas_mineras_camioneta_5_toneladas_salmon_vortex.jpg",
+    "relacionados": [
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_cinta_reflectiva_3m_roja",
+      "prod_casco_msa_blanco_141"
+    ]
+  },
+  {
+    "id": "prod_ducto_ventilacion_flexible_mineria",
+    "nombre": "Ducto Ventilacion Flexible Mineria",
+    "tipo": "Sistema de Ventilación",
+    "categoria": "Construcción",
+    "subcategoria": "Ventilación Industrial",
+    "descripcion": "Ducto de ventilación flexible para minería y espacios confinados.",
+    "etiquetas": [
+      "ducto",
+      "ventilacion",
+      "flexible",
+      "mineria"
+    ],
+    "color": "",
+    "imagen": "/productos/ducto_ventilacion_flexible_mineria.jpg",
+    "relacionados": [
+      "prod_ductos_rigidos_ventilacion_mineria",
+      "prod_lona_toldo_cubierta_impermeable_camion",
+      "prod_cemento_portland_apasco_138",
+      "prod_cemento_portland_apasco_128"
+    ]
+  },
+  {
+    "id": "prod_ductos_rigidos_ventilacion_mineria",
+    "nombre": "Ductos Rigidos Ventilacion Mineria",
+    "tipo": "Sistema de Ventilación",
+    "categoria": "Construcción",
+    "subcategoria": "Ventilación Industrial",
+    "descripcion": "Ductos rígidos de ventilación industrial para minería y construcción.",
+    "etiquetas": [
+      "ductos",
+      "rigidos",
+      "ventilacion",
+      "mineria"
+    ],
+    "color": "",
+    "imagen": "/productos/ductos_rigidos_ventilacion_mineria.jpg",
+    "relacionados": [
+      "prod_ducto_ventilacion_flexible_mineria",
+      "prod_lona_toldo_cubierta_impermeable_camion",
+      "prod_cemento_portland_apasco_138",
+      "prod_cemento_portland_apasco_128"
+    ]
+  },
+  {
+    "id": "prod_gafas_seguridad_3m_119",
+    "nombre": "Gafas Seguridad 3M",
+    "tipo": "Equipo de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Protección Visual",
+    "descripcion": "Gafas de seguridad 3M con lentes anti-rayaduras y protección UV.",
+    "etiquetas": [
+      "gafas",
+      "seguridad"
+    ],
+    "color": "",
+    "imagen": "/productos/gafas_seguridad_3m_119.jpg",
+    "relacionados": [
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_129",
+      "prod_bota_seguridad_industrial_marron",
+      "prod_bandera_seguridad_reflectiva_vehiculo_asta",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex"
+    ]
+  },
+  {
+    "id": "prod_gafas_seguridad_3m_129",
+    "nombre": "Gafas Seguridad 3M",
+    "tipo": "Equipo de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Protección Visual",
+    "descripcion": "Gafas de seguridad 3M con lentes anti-rayaduras y protección UV.",
+    "etiquetas": [
+      "gafas",
+      "seguridad"
+    ],
+    "color": "",
+    "imagen": "/productos/gafas_seguridad_3m_129.jpg",
+    "relacionados": [
+      "prod_gafas_seguridad_3m_139",
+      "prod_gafas_seguridad_3m_119",
+      "prod_bota_seguridad_industrial_marron",
+      "prod_bandera_seguridad_reflectiva_vehiculo_asta",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex"
+    ]
+  },
+  {
+    "id": "prod_gafas_seguridad_3m_139",
+    "nombre": "Gafas Seguridad 3M",
+    "tipo": "Equipo de Seguridad",
+    "categoria": "Seguridad Industrial",
+    "subcategoria": "Protección Visual",
+    "descripcion": "Gafas de seguridad 3M con lentes anti-rayaduras y protección UV.",
+    "etiquetas": [
+      "gafas",
+      "seguridad"
+    ],
+    "color": "",
+    "imagen": "/productos/gafas_seguridad_3m_139.jpg",
+    "relacionados": [
+      "prod_gafas_seguridad_3m_129",
+      "prod_gafas_seguridad_3m_119",
+      "prod_bota_seguridad_industrial_marron",
+      "prod_bandera_seguridad_reflectiva_vehiculo_asta",
+      "prod_cunas_mineras_camioneta_5_toneladas_salmon_vortex"
+    ]
+  },
+  {
+    "id": "prod_indicador_retenedor_tuercas_rueda",
+    "nombre": "Indicador Retenedor Tuercas Rueda",
+    "tipo": "Indicador de Seguridad",
+    "categoria": "Ferretería",
+    "subcategoria": "Fijaciones y Sujeción",
+    "descripcion": "Indicadores retenedores de tuercas para rueda, seguridad en vehículos pesados.",
+    "etiquetas": [
+      "indicador",
+      "retenedor",
+      "tuercas",
+      "rueda"
+    ],
+    "color": "",
+    "imagen": "/productos/indicador_retenedor_tuercas_rueda.jpg",
+    "relacionados": [
+      "prod_cinta_metrica_stanley_142",
+      "prod_cinta_metrica_stanley_132",
+      "prod_cinta_metrica_stanley_122"
+    ]
+  },
+  {
+    "id": "prod_juego_llaves_combinadas_123",
+    "nombre": "Juego Llaves Combinadas",
+    "tipo": "Herramienta Manual",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Manuales",
+    "descripcion": "Juego de llaves combinadas de acero cromo vanadio con acabado pulido.",
+    "etiquetas": [
+      "juego",
+      "llaves",
+      "combinadas"
+    ],
+    "color": "",
+    "imagen": "/productos/juego_llaves_combinadas_123.jpg",
+    "relacionados": [
+      "prod_juego_llaves_combinadas_133",
+      "prod_martillo_truper_16oz_136",
+      "prod_martillo_truper_16oz_126",
+      "prod_martillo_truper_16oz_116",
+      "prod_taladro_percutor_dewalt_140"
+    ]
+  },
+  {
+    "id": "prod_juego_llaves_combinadas_133",
+    "nombre": "Juego Llaves Combinadas",
+    "tipo": "Herramienta Manual",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Manuales",
+    "descripcion": "Juego de llaves combinadas de acero cromo vanadio con acabado pulido.",
+    "etiquetas": [
+      "juego",
+      "llaves",
+      "combinadas"
+    ],
+    "color": "",
+    "imagen": "/productos/juego_llaves_combinadas_133.jpg",
+    "relacionados": [
+      "prod_juego_llaves_combinadas_123",
+      "prod_martillo_truper_16oz_136",
+      "prod_martillo_truper_16oz_126",
+      "prod_martillo_truper_16oz_116",
+      "prod_taladro_percutor_dewalt_140"
+    ]
+  },
+  {
+    "id": "prod_lona_toldo_cubierta_impermeable_camion",
+    "nombre": "Lona Toldo Cubierta Impermeable Camion",
+    "tipo": "Cubierta Industrial",
+    "categoria": "Construcción",
+    "subcategoria": "Protección y Cubierta",
+    "descripcion": "Lona toldo impermeable para camión, resistente a rayos UV y lluvia.",
+    "etiquetas": [
+      "lona",
+      "toldo",
+      "cubierta",
+      "impermeable",
+      "camion"
+    ],
+    "color": "",
+    "imagen": "/productos/lona_toldo_cubierta_impermeable_camion.jpg",
+    "relacionados": [
+      "prod_ductos_rigidos_ventilacion_mineria",
+      "prod_ducto_ventilacion_flexible_mineria",
+      "prod_cemento_portland_apasco_138",
+      "prod_cemento_portland_apasco_128"
+    ]
+  },
+  {
+    "id": "prod_martillo_rotatorio_makita_avt",
+    "nombre": "Martillo Rotatorio Makita Avt",
+    "tipo": "Herramienta Eléctrica",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Eléctricas",
+    "descripcion": "Martillo rotatorio Makita AVT con tecnología anti-vibración para perforación.",
+    "etiquetas": [
+      "martillo",
+      "rotatorio",
+      "makita",
+      "avt"
+    ],
+    "color": "",
+    "imagen": "/productos/martillo_rotatorio_makita_avt.jpg",
+    "relacionados": [
+      "prod_taladro_percutor_dewalt_140",
+      "prod_taladro_percutor_dewalt_130",
+      "prod_taladro_percutor_dewalt_120",
+      "prod_martillo_truper_16oz_136",
+      "prod_martillo_truper_16oz_126"
+    ]
+  },
+  {
+    "id": "prod_martillo_truper_16oz_116",
+    "nombre": "Martillo Truper 16Oz",
+    "tipo": "Herramienta Manual",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Manuales",
+    "descripcion": "Martillo de uña Truper 16oz con mango anti-vibración para carpintería y construcción.",
+    "etiquetas": [
+      "martillo",
+      "truper",
+      "16oz"
+    ],
+    "color": "",
+    "imagen": "/productos/martillo_truper_16oz_116.jpg",
+    "relacionados": [
+      "prod_martillo_truper_16oz_136",
+      "prod_martillo_truper_16oz_126",
+      "prod_juego_llaves_combinadas_133",
+      "prod_juego_llaves_combinadas_123",
+      "prod_martillo_rotatorio_makita_avt"
+    ]
+  },
+  {
+    "id": "prod_martillo_truper_16oz_126",
+    "nombre": "Martillo Truper 16Oz",
+    "tipo": "Herramienta Manual",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Manuales",
+    "descripcion": "Martillo de uña Truper 16oz con mango anti-vibración para carpintería y construcción.",
+    "etiquetas": [
+      "martillo",
+      "truper",
+      "16oz"
+    ],
+    "color": "",
+    "imagen": "/productos/martillo_truper_16oz_126.jpg",
+    "relacionados": [
+      "prod_martillo_truper_16oz_136",
+      "prod_martillo_truper_16oz_116",
+      "prod_juego_llaves_combinadas_133",
+      "prod_juego_llaves_combinadas_123",
+      "prod_martillo_rotatorio_makita_avt"
+    ]
+  },
+  {
+    "id": "prod_martillo_truper_16oz_136",
+    "nombre": "Martillo Truper 16Oz",
+    "tipo": "Herramienta Manual",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Manuales",
+    "descripcion": "Martillo de uña Truper 16oz con mango anti-vibración para carpintería y construcción.",
+    "etiquetas": [
+      "martillo",
+      "truper",
+      "16oz"
+    ],
+    "color": "",
+    "imagen": "/productos/martillo_truper_16oz_136.jpg",
+    "relacionados": [
+      "prod_martillo_truper_16oz_126",
+      "prod_martillo_truper_16oz_116",
+      "prod_juego_llaves_combinadas_133",
+      "prod_juego_llaves_combinadas_123",
+      "prod_martillo_rotatorio_makita_avt"
+    ]
+  },
+  {
+    "id": "prod_multimetro_digital_fluke_117",
+    "nombre": "Multimetro Digital Fluke",
+    "tipo": "Instrumento Eléctrico",
+    "categoria": "Electricidad",
+    "subcategoria": "Instrumentos de Medición",
+    "descripcion": "Multímetro digital Fluke 115 de verdadero valor eficaz (TRMS) para electricistas.",
+    "etiquetas": [
+      "multimetro",
+      "digital",
+      "fluke"
+    ],
+    "color": "",
+    "imagen": "/productos/multimetro_digital_fluke_117.jpg",
+    "relacionados": [
+      "prod_multimetro_digital_fluke_137",
+      "prod_multimetro_digital_fluke_127",
+      "prod_cable_electrico_calibre_10_134",
+      "prod_cable_electrico_calibre_10_124"
+    ]
+  },
+  {
+    "id": "prod_multimetro_digital_fluke_127",
+    "nombre": "Multimetro Digital Fluke",
+    "tipo": "Instrumento Eléctrico",
+    "categoria": "Electricidad",
+    "subcategoria": "Instrumentos de Medición",
+    "descripcion": "Multímetro digital Fluke 115 de verdadero valor eficaz (TRMS) para electricistas.",
+    "etiquetas": [
+      "multimetro",
+      "digital",
+      "fluke"
+    ],
+    "color": "",
+    "imagen": "/productos/multimetro_digital_fluke_127.jpg",
+    "relacionados": [
+      "prod_multimetro_digital_fluke_137",
+      "prod_multimetro_digital_fluke_117",
+      "prod_cable_electrico_calibre_10_134",
+      "prod_cable_electrico_calibre_10_124"
+    ]
+  },
+  {
+    "id": "prod_multimetro_digital_fluke_137",
+    "nombre": "Multimetro Digital Fluke",
+    "tipo": "Instrumento Eléctrico",
+    "categoria": "Electricidad",
+    "subcategoria": "Instrumentos de Medición",
+    "descripcion": "Multímetro digital Fluke 115 de verdadero valor eficaz (TRMS) para electricistas.",
+    "etiquetas": [
+      "multimetro",
+      "digital",
+      "fluke"
+    ],
+    "color": "",
+    "imagen": "/productos/multimetro_digital_fluke_137.jpg",
+    "relacionados": [
+      "prod_multimetro_digital_fluke_127",
+      "prod_multimetro_digital_fluke_117",
+      "prod_cable_electrico_calibre_10_134",
+      "prod_cable_electrico_calibre_10_124"
+    ]
+  },
+  {
+    "id": "prod_pintura_sherwin_williams_115",
+    "nombre": "Pintura Sherwin Williams",
+    "tipo": "Pintura",
+    "categoria": "Pinturas",
+    "subcategoria": "Pinturas de Interior",
+    "descripcion": "Pintura vinílica Sherwin-Williams de alta cobertura para muros y plafones.",
+    "etiquetas": [
+      "pintura",
+      "sherwin",
+      "williams"
+    ],
+    "color": "",
+    "imagen": "/productos/pintura_sherwin_williams_115.jpg",
+    "relacionados": [
+      "prod_pintura_sherwin_williams_135",
+      "prod_pintura_sherwin_williams_125"
+    ]
+  },
+  {
+    "id": "prod_pintura_sherwin_williams_125",
+    "nombre": "Pintura Sherwin Williams",
+    "tipo": "Pintura",
+    "categoria": "Pinturas",
+    "subcategoria": "Pinturas de Interior",
+    "descripcion": "Pintura vinílica Sherwin-Williams de alta cobertura para muros y plafones.",
+    "etiquetas": [
+      "pintura",
+      "sherwin",
+      "williams"
+    ],
+    "color": "",
+    "imagen": "/productos/pintura_sherwin_williams_125.jpg",
+    "relacionados": [
+      "prod_pintura_sherwin_williams_135",
+      "prod_pintura_sherwin_williams_115"
+    ]
+  },
+  {
+    "id": "prod_pintura_sherwin_williams_135",
+    "nombre": "Pintura Sherwin Williams",
+    "tipo": "Pintura",
+    "categoria": "Pinturas",
+    "subcategoria": "Pinturas de Interior",
+    "descripcion": "Pintura vinílica Sherwin-Williams de alta cobertura para muros y plafones.",
+    "etiquetas": [
+      "pintura",
+      "sherwin",
+      "williams"
+    ],
+    "color": "",
+    "imagen": "/productos/pintura_sherwin_williams_135.jpg",
+    "relacionados": [
+      "prod_pintura_sherwin_williams_125",
+      "prod_pintura_sherwin_williams_115"
+    ]
+  },
+  {
+    "id": "prod_puntas_desconchadoras",
+    "nombre": "Puntas Desconchadoras",
+    "tipo": "Accesorio Industrial",
+    "categoria": "Herramientas",
+    "subcategoria": "Accesorios para Herramientas",
+    "descripcion": "Puntas de repuesto para desconchadoras, para limpieza y preparación de superficies.",
+    "etiquetas": [
+      "puntas",
+      "desconchadoras"
+    ],
+    "color": "",
+    "imagen": "/productos/puntas_desconchadoras.jpg",
+    "relacionados": [
+      "prod_taladro_percutor_dewalt_140",
+      "prod_taladro_percutor_dewalt_130",
+      "prod_taladro_percutor_dewalt_120",
+      "prod_martillo_truper_16oz_136",
+      "prod_martillo_truper_16oz_126"
+    ]
+  },
+  {
+    "id": "prod_taladro_percutor_dewalt_120",
+    "nombre": "Taladro Percutor Dewalt",
+    "tipo": "Herramienta Eléctrica",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Eléctricas",
+    "descripcion": "Taladro percutor inalámbrico DeWalt 20V con mandril de 1/2 pulgada.",
+    "etiquetas": [
+      "taladro",
+      "percutor",
+      "dewalt"
+    ],
+    "color": "",
+    "imagen": "/productos/taladro_percutor_dewalt_120.jpg",
+    "relacionados": [
+      "prod_taladro_percutor_dewalt_140",
+      "prod_taladro_percutor_dewalt_130",
+      "prod_martillo_rotatorio_makita_avt",
+      "prod_puntas_desconchadoras",
+      "prod_martillo_truper_16oz_136"
+    ]
+  },
+  {
+    "id": "prod_taladro_percutor_dewalt_130",
+    "nombre": "Taladro Percutor Dewalt",
+    "tipo": "Herramienta Eléctrica",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Eléctricas",
+    "descripcion": "Taladro percutor inalámbrico DeWalt 20V con mandril de 1/2 pulgada.",
+    "etiquetas": [
+      "taladro",
+      "percutor",
+      "dewalt"
+    ],
+    "color": "",
+    "imagen": "/productos/taladro_percutor_dewalt_130.jpg",
+    "relacionados": [
+      "prod_taladro_percutor_dewalt_140",
+      "prod_taladro_percutor_dewalt_120",
+      "prod_martillo_rotatorio_makita_avt",
+      "prod_puntas_desconchadoras",
+      "prod_martillo_truper_16oz_136"
+    ]
+  },
+  {
+    "id": "prod_taladro_percutor_dewalt_140",
+    "nombre": "Taladro Percutor Dewalt",
+    "tipo": "Herramienta Eléctrica",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas Eléctricas",
+    "descripcion": "Taladro percutor inalámbrico DeWalt 20V con mandril de 1/2 pulgada.",
+    "etiquetas": [
+      "taladro",
+      "percutor",
+      "dewalt"
+    ],
+    "color": "",
+    "imagen": "/productos/taladro_percutor_dewalt_140.jpg",
+    "relacionados": [
+      "prod_taladro_percutor_dewalt_130",
+      "prod_taladro_percutor_dewalt_120",
+      "prod_martillo_rotatorio_makita_avt",
+      "prod_puntas_desconchadoras",
+      "prod_martillo_truper_16oz_136"
+    ]
+  }
+]
